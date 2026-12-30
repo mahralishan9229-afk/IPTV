@@ -1,0 +1,6 @@
+{
+  "name": "Ali Shan IPTV",
+  "description": "Personal IPTV & live stream player branded for Ali Shan with M3U playlists, HLS playback, categories, favorites, and Picture-in-Picture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

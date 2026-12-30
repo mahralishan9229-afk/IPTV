@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ali Shan IPTV</string>
+    <string name="brand_title">Ali Shan</string>
+    <string name="brand_subtitle">IPTV PLAYER</string>
+    <string name="brand_owner_credit">Official App of Ali Shan</string>
+    <string name="brand_tagline">Live TV, M3U Playlists &amp; HD Streaming</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_playlists">Playlists</string>
+
+    <string name="action_add_playlist">Add Playlist</string>
+    <string name="action_add_channel">Add Stream</string>
+    <string name="action_import_file">Import M3U File</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_watch_now">Watch Now</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_clear_history">Clear History</string>
+    <string name="action_search_channels">Search channels or categories…</string>
+
+    <string name="cd_ali_shan_logo">Ali Shan IPTV Logo</string>
+    <string name="cd_hero_banner">Ali Shan IPTV Featured Cinema Banner</string>
+    <string name="cd_empty_illustration">Empty channel signal illustration</string>
+    <string name="cd_play_pause">Play or pause stream</string>
+    <string name="cd_previous_channel">Previous channel</string>
+    <string name="cd_next_channel">Next channel</string>
+    <string name="cd_fullscreen">Toggle fullscreen</string>
+    <string name="cd_pip">Enter Picture-in-Picture</string>
+    <string name="cd_mute">Toggle mute</string>
+    <string name="cd_aspect_ratio">Cycle aspect ratio</string>
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_stream_info">Stream information</string>
+    <string name="cd_copy_url">Copy stream URL</string>
+    <string name="cd_layout_toggle">Toggle list or grid view</string>
+    <string name="cd_sort">Sort channels</string>
+    <string name="cd_delete_playlist">Delete playlist</string>
+    <string name="cd_refresh_playlist">Refresh playlist</string>
+    <string name="cd_add_source">Add playlist or stream</string>
+</resources>
